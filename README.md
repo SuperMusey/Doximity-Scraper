@@ -4,4 +4,4 @@ Install [uv](https://docs.astral.sh/uv/getting-started/installation/#standalone-
 
 Run `uv sync`
 
-Run `uv run doximity-scrper.py`
+Run `uv run doximity-scraper.py`
