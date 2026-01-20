@@ -1,0 +1,12 @@
+[project]
+name = "doximity-scraper"
+version = "0.1.0"
+description = "Web scraper for Doximity doctor directory"
+requires-python = ">=3.11"
+dependencies = [
+    "selenium>=4.16.0",
+    "requests>=2.31.0",
+    "webdriver-manager>=4.0.0",
+    "beautifulsoup4>=4.12.2",
+    "pydantic>=2.5.0",
+]
